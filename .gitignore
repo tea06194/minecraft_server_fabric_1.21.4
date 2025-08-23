@@ -21,3 +21,6 @@ ops.json
 /eula.txt
 /modernfix/
 .env
+/squaremap/data/
+/squaremap/locale/
+/squaremap/web/
