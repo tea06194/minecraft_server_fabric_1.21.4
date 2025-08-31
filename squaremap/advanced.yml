@@ -22,24 +22,14 @@ world-settings:
         color-overrides:
             biomes:
                 foliage:
+                    minecraft:jungle: '#1f8907'
+                    minecraft:mangrove_swamp: '#6f9623'
                     minecraft:sparse_jungle: '#1f8907'
                     minecraft:bamboo_jungle: '#1f8907'
                     minecraft:dark_forest: '#1c7b07'
-                    minecraft:jungle: '#1f8907'
-                    minecraft:mangrove_swamp: '#6f9623'
                 grass: {}
                 water: {}
             blocks:
-                minecraft:attached_melon_stem: '#E0C71C'
-                minecraft:terracotta: '#9E6246'
-                minecraft:mycelium: '#6F6265'
-                minecraft:wither_rose: '#211A16'
-                minecraft:orange_tulip: '#BD6A22'
-                minecraft:lily_pad: '#208030'
-                minecraft:dandelion: '#FFEC4F'
-                minecraft:cornflower: '#466AEB'
-                minecraft:rose_bush: '#9B221A'
-                minecraft:pink_tulip: '#EBC5FD'
                 minecraft:glass: '#FFFFFF'
                 minecraft:blue_orchid: '#2ABFFD'
                 minecraft:sunflower: '#FFEC4F'
@@ -58,3 +48,13 @@ world-settings:
                 minecraft:azure_bluet: '#F7F7F7'
                 minecraft:allium: '#B878ED'
                 minecraft:pink_petals: '#FFB4DB'
+                minecraft:attached_melon_stem: '#E0C71C'
+                minecraft:terracotta: '#9E6246'
+                minecraft:mycelium: '#6F6265'
+                minecraft:wither_rose: '#211A16'
+                minecraft:orange_tulip: '#BD6A22'
+                minecraft:lily_pad: '#208030'
+                minecraft:dandelion: '#FFEC4F'
+                minecraft:cornflower: '#466AEB'
+                minecraft:rose_bush: '#9B221A'
+                minecraft:pink_tulip: '#EBC5FD'

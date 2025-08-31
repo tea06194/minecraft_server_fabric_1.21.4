@@ -33,6 +33,23 @@ settings:
 world-settings:
     default:
         map:
+            markers:
+                spawn-icon:
+                    enabled: true
+                    show-controls: true
+                    default-hidden: false
+                    layer-priority: 0
+                    z-index: 0
+                world-border:
+                    enabled: true
+                    show-controls: true
+                    default-hidden: false
+                    layer-priority: 1
+                    z-index: 1
+                update-interval-seconds: 5
+            visibility-limits:
+            -   type: world-border
+                enabled: 'false'
             enabled: true
             display-name: '{world}'
             order: 0
@@ -59,23 +76,6 @@ world-settings:
                 max-chunks-per-interval: 1024
                 interval-seconds: 15
                 max-render-threads: -1
-            markers:
-                update-interval-seconds: 5
-                spawn-icon:
-                    enabled: true
-                    show-controls: true
-                    default-hidden: false
-                    layer-priority: 0
-                    z-index: 0
-                world-border:
-                    enabled: true
-                    show-controls: true
-                    default-hidden: false
-                    layer-priority: 1
-                    z-index: 1
-            visibility-limits:
-            -   type: world-border
-                enabled: 'false'
         player-tracker:
             enabled: true
             update-interval-seconds: 1
